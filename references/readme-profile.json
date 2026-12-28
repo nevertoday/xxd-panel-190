@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 190｜Naive Cool Pastel with Warm Accents: keeps only a few visual clues from a photo and draws them as a small naive pastel vignette — simple shapes, soft loose edges, simplified perspective and proportions — in oil pastel, dry pastel, crayon and a little gouache with visible grain, smudging, bare paper and layered strokes. Cool grey pastels (grey-blue, misty blue, misty violet, grey-green) set the mood, often in horizontal bands, with a small warm note of brick red, pink-brown, apricot or soft orange. The vignette floats in wide deliberate whitespace that reads as sky, air or silence, with a few light, literary words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-190 or asks for naive oil-pastel or chalk-pastel poetic vignettes with cool tones and warm accents from a photo.",
-  "short_description": "冷主暖辅朴拙粉彩：把照片画成一幅小小的朴拙粉彩小品，冷灰调为主，点一点暖色",
+  "short_description": "散边淡彩画·干粉彩擦蹭·画室习作：把照片画成一幅小小的朴拙粉彩小品，冷灰调为主，点一点暖色",
   "zh-CN": {
-    "name": "冷主暖辅朴拙粉彩",
+    "name": "散边淡彩画·干粉彩擦蹭·画室习作",
+    "old_name": "冷主暖辅朴拙粉彩",
+    "open": "整间厨房和车厢它都不画全，粉笔涂到边就散进粗纸里。大半张纸空着，浮着几行灰调细斜字。",
+    "points": [
+      {
+        "title": "小角落涂满，车厢空着",
+        "text": "火车窗边读信那张，人、窗景和桌角的相机都涂得实实的，走道空成了白纸，座椅只剩肩后一小块。四周一空，左边正好落字，读信的人也不被车厢挤着。",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "干粉笔偏要画冰块",
+        "text": "拿干粉笔画透明冰块，听着就不搭。水晶碗盛红樱桃那张，雕花玻璃和碎冰都用粉彩蹭出来。冷硬的反光化成了毛边粉灰，这碗冰樱桃看着发软，一点不扎手。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "粉彩画在白纸上，怎么才不像硬贴的补丁？让边缘擦蹭露底，粉笔扫过粗纸时漏出纸纹白点。边缘一松开，画就能融进空白里。",
+    "trick_prompt": "米白粗纹纸底，下方画一小块干粉彩插画，边缘擦蹭露底散进纸面；冷灰打底、暖色点题，上方空白落细斜字。",
+    "when": "背景杂乱、带一抹暖色的日常照：窗边挑果、花店包花、桌上的红樱桃。",
     "tagline": "把照片画成一幅小小的朴拙粉彩小品，冷灰调为主，只点一点暖色。",
     "look": "照片只留下少量最能代表它的线索，画成一幅很小的朴拙小品：形体简单、轮廓柔软，透视和比例都被概括。用油画棒、干粉彩、粉蜡笔和少量不透明水粉，保留颗粒、擦蹭、露底和叠色。主色是灰蓝、雾蓝、雾紫、灰绿这类冷灰调粉彩，常用横向色带分层，再用一点砖红、粉棕、暖杏或柔橙点题。四周大片空白像天空、空气或沉默，配几个轻细的人文感小字。",
     "traits": ["朴拙粉彩", "冷主暖辅", "粉质颗粒", "小图幅", "诗性留白"],
