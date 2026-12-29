@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 190｜Naive Cool Pastel with Warm Accents: keeps only a few visual clues from a photo and draws them as a small naive pastel vignette — simple shapes, soft loose edges, simplified perspective and proportions — in oil pastel, dry pastel, crayon and a little gouache with visible grain, smudging, bare paper and layered strokes. Cool grey pastels (grey-blue, misty blue, misty violet, grey-green) set the mood, often in horizontal bands, with a small warm note of brick red, pink-brown, apricot or soft orange. The vignette floats in wide deliberate whitespace that reads as sky, air or silence, with a few light, literary words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-190 or asks for naive oil-pastel or chalk-pastel poetic vignettes with cool tones and warm accents from a photo.",
+  "skill_description": "XXD Panel 190｜Feathered Pale Drawing · Rubbed Dry Pastel · Studio Study: keeps only a few visual clues from a photo and draws them as a small naive pastel vignette — simple shapes, soft loose edges, simplified perspective and proportions — in oil pastel, dry pastel, crayon and a little gouache with visible grain, smudging, bare paper and layered strokes. Cool grey pastels (grey-blue, misty blue, misty violet, grey-green) set the mood, often in horizontal bands, with a small warm note of brick red, pink-brown, apricot or soft orange. The vignette floats in wide deliberate whitespace that reads as sky, air or silence, with a few light, literary words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-190 or asks for naive oil-pastel or chalk-pastel poetic vignettes with cool tones and warm accents from a photo. Formerly Naive Cool Pastel with Warm Accents.",
   "short_description": "散边淡彩画·干粉彩擦蹭·画室习作：把照片画成一幅小小的朴拙粉彩小品，冷灰调为主，点一点暖色",
   "zh-CN": {
     "name": "散边淡彩画·干粉彩擦蹭·画室习作",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Naive Cool Pastel with Warm Accents",
+    "name": "Feathered Pale Drawing · Rubbed Dry Pastel · Studio Study",
+    "old_name": "Naive Cool Pastel with Warm Accents",
+    "open": "The kitchen and train carriage are both only partly shown; pastel strokes feather into the rough paper at the edges. Most of the sheet stays bare, with a few fine, slanted lines of grey-toned text floating in the open space.",
+    "points": [
+      {
+        "title": "A filled-in corner, an empty carriage",
+        "text": "In the train-window letter scene, the person, the view outside, and the camera on the table corner are all rendered solidly; the aisle is left white, and only a small patch of the seat shows behind their shoulder. That open space gives the words a natural home on the left and keeps the carriage from crowding the person reading.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "Dry pastel for ice",
+        "text": "Dry pastel seems an unlikely choice for clear ice cubes. In the scene with red cherries in a crystal bowl, both the cut glass and ice cubes are rubbed in with pastel. Their hard reflections turn into powdery, ragged edges, so the ice cherries look soft to the touch.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "How do you keep pastel on white paper from looking like a patch stuck on top? Rub back the edges to let the paper show through; as you sweep pastel across rough paper, little white flecks of the paper grain peek through. Once the edges loosen, the picture can blend into the blank space.",
+    "trick_prompt": "Warm ivory rough-textured paper, a small patch of dry pastel illustration near the bottom, rubbed-back edges fading into the paper; a cool grey base with warm accents, fine slanted text in the open space above.",
+    "when": "Everyday photos with a busy background and a touch of warmth: picking fruit by a window, wrapping flowers at a florist, or red cherries on a table.",
     "tagline": "Draws a photo as a small naive pastel vignette in cool greys, with only a touch of warm colour.",
     "look": "Only a few clues that best stand for your photo are kept and drawn as a very small naive vignette: simple shapes, soft outlines, perspective and proportions simplified. It is made with oil pastel, dry pastel, crayon and a little gouache, keeping the grain, smudges, bare paper and layered strokes. The main colours are cool grey pastels such as grey-blue, misty blue, misty violet and grey-green, often laid in horizontal bands, with a small warm note of brick red, pink-brown, apricot or soft orange. Wide empty space around it reads as sky, air or silence, with a few light, literary words.",
     "traits": ["Naive pastel", "Cool with warm accent", "Chalky grain", "Small vignette", "Poetic whitespace"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "寒色主体の素朴なパステル",
-    "tagline": "写真を寒色のグレートーンを主にした小さな素朴なパステル画にし、暖色をほんの少し添えます。",
+    "name": "縁がほどける淡彩画・パステルのかすれ塗り・アトリエ習作",
+    "old_name": "寒色主体の素朴なパステル",
+    "open": "キッチンも車両も、全体を描き切ることはしません。パステルの縁をこすり、ざらついた紙になじませます。紙の大半は白く残し、灰色の細い斜め文字を数行浮かべます。",
+    "points": [
+      {
+        "title": "小さな一角を塗りつぶし、車内には余白",
+        "text": "列車の窓辺で手紙を読む絵では、人と窓の外の景色、テーブルの端にあるカメラをしっかり描き、通路は白紙のまま、座席は肩の後ろに一部だけ見えています。周りに余白があるので、左側にはちょうど文字が入りますし、手紙を読む人も車内に押し込められた感じになりません。",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "ドライパステルで氷を描く",
+        "text": "ドライパステルで透明な氷を描くなんて、ちぐはぐに聞こえます。赤いサクランボを盛ったクリスタルのボウルの絵では、彫り模様のガラスも氷のかけらも、パステルをこすって描いています。冷たく硬い反射が、毛羽立った粉っぽい灰色に変わり、氷で冷やしたサクランボが柔らかそうに見えて、少しもとげとげしくありません。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "白い紙に描いたパステル画を、貼り付けたつぎあてのように見せないためには、縁をこすって紙の地を見せます。パステルがざら紙をかすめると、紙目の白い点が残ります。縁がゆるむと、絵が余白になじみます。",
+    "trick_prompt": "生成り色のざら紙。下の方に小さなドライパステルのイラストを描き、縁をこすって紙の白を見せながら紙面になじませる。冷たい灰色をベースに、暖色をアクセントにする。上部の余白に細い斜体文字を置く。",
+    "when": "背景がごちゃついていて、暖かい色がひとつ入った日常の写真。窓辺で果物を選ぶ場面、花屋で花を包む場面、テーブルの赤いサクランボなど。",
+    "tagline": "写真を、小さく素朴なパステル画に描きます。冷たいグレーを基調に、暖色をほんの少し添えます。",
     "look": "写真をいちばんよく表す手がかりだけを少し残し、ごく小さな素朴な小品として描きます。形はシンプルで輪郭は柔らかく、遠近や比率も簡略化します。オイルパステル、ドライパステル、クレヨン、少量の不透明水彩を使い、粒子、こすれ、紙の地、重ね塗りを残します。主な色は灰青、霧のような青、霧のような紫、灰緑などの寒色寄りのグレイッシュなパステルで、横の色帯で層をつくることが多く、レンガ色、ピンクがかった茶、杏色、柔らかな橙をほんの少し差します。周りの大きな余白は空や空気、沈黙のように見え、軽やかで人文的な小さな文字を数語添えます。",
-    "traits": ["素朴なパステル", "寒色に暖色の差し色", "粉っぽい粒子", "小さな画面", "詩的な余白"],
+    "traits": ["素朴なパステル画", "寒色が主で暖色がアクセント", "粉っぽい粒子感", "小さな画面", "詩的な余白"],
     "good": [
       "静かで情感のある風景の断片：海辺、遠くの山、畑、夕暮れの屋根",
       "広い空間にいる一人や一つの物：海辺の後ろ姿、窓辺の椅子、雪の中の木",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "차가운 파스텔과 따뜻한 강조색",
-    "tagline": "사진을 차가운 회색조의 작은 소박한 파스텔 그림으로 그리고 따뜻한 색을 한 점만 더합니다.",
+    "name": "가장자리가 흩어지는 담채 · 드라이 파스텔 터치 · 화실 습작",
+    "old_name": "차가운 파스텔과 따뜻한 강조색",
+    "open": "주방 전체나 열차 객실 전체를 그리지 않고, 파스텔은 가장자리에서 거친 종이 결 속으로 흩어져요. 종이의 대부분은 비워 두고, 그 위에 가늘고 비스듬한 회색 글씨 몇 줄이 떠 있어요.",
+    "points": [
+      {
+        "title": "작은 구석은 꽉 채우고, 객실은 비워 두기",
+        "text": "열차 창가에서 편지를 읽는 그림에서는 사람과 창밖 풍경, 테이블 모서리의 카메라를 꼼꼼히 채색했어요. 통로는 흰 종이처럼 비워 두고, 좌석은 어깨 뒤에 작은 부분만 남겼어요. 주변이 비어 있으니 왼쪽에 글씨를 놓기 좋고, 편지를 읽는 사람도 객실에 짓눌리지 않아요.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "드라이 파스텔로 얼음을 그리기",
+        "text": "드라이 파스텔로 투명한 얼음 조각을 그린다니 어울리지 않는 조합처럼 들려요. 크리스털 그릇에 빨간 체리를 담은 그림에서는 무늬를 새긴 유리와 잘게 부서진 얼음도 파스텔로 문질러 표현했어요. 차갑고 단단해 보이던 반짝임이 보슬보슬한 가루 질감으로 바뀌어, 얼음과 체리가 담긴 그릇이 말랑해 보이고 손을 찌를 것 같지 않아요.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "흰 종이에 파스텔로 그리면 왜 딱 붙여 놓은 조각처럼 보일까요? 가장자리를 문질러 종이 밑바탕이 드러나게 하고, 거친 종이 위를 파스텔로 쓸어 종이 결의 흰 점이 비치게 해요. 가장자리가 풀리면 그림이 빈 공간에 자연스럽게 스며들어요.",
+    "trick_prompt": "아이보리색 거친 결 종이 바탕, 아래쪽에 작은 드라이 파스텔 삽화, 가장자리를 문질러 종이 바탕을 드러내고 파스텔이 종이 결 속으로 흩어지는 표현; 차가운 회색으로 바탕을 깔고 따뜻한 색으로 포인트를 주며, 위쪽 빈 공간에 가늘고 비스듬한 글씨.",
+    "when": "배경이 어수선하고 따뜻한 색이 한 점 들어간 일상 사진: 창가에서 과일을 고르는 장면, 꽃집에서 꽃을 포장하는 장면, 탁자 위의 빨간 체리.",
+    "tagline": "사진을 작고 소박한 파스텔 소품처럼 그려요. 차가운 회색조를 주로 쓰고 따뜻한 색은 살짝만 더해요.",
     "look": "사진을 가장 잘 나타내는 단서만 조금 남겨 아주 작은 소박한 그림으로 그립니다. 형태는 단순하고 윤곽은 부드러우며 원근과 비율도 단순하게 정리합니다. 오일 파스텔, 드라이 파스텔, 크레용, 약간의 과슈를 써서 입자, 문지른 자국, 드러난 종이, 겹친 색을 남깁니다. 주색은 회청색, 안개 파랑, 안개 보라, 회녹색 같은 차가운 회색조 파스텔이고, 가로 색띠로 층을 나누는 일이 많으며, 벽돌색, 분홍빛 갈색, 살구색, 부드러운 주황을 아주 조금 더합니다. 둘레의 넓은 여백은 하늘이나 공기, 침묵처럼 보이고, 가볍고 인문적인 작은 글자 몇 개를 둡니다.",
-    "traits": ["소박한 파스텔", "차가운 색과 따뜻한 포인트", "분필 같은 입자", "작은 화면", "시적인 여백"],
+    "traits": ["소박한 파스텔", "차가운 색조에 따뜻한 포인트", "분필 같은 입자감", "작은 그림", "시적인 여백"],
     "good": [
       "조용하고 감정이 있는 풍경 조각: 바닷가, 먼 산, 들판, 해 질 녘 지붕",
       "넓은 공간 속 한 사람이나 한 사물: 바닷가의 뒷모습, 창가 의자, 눈 속 나무",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "باستيل عفوي بارد بلمسات دافئة",
-    "tagline": "يرسم الصورة لوحةً صغيرة عفوية بالباستيل في درجات رمادية باردة، مع لمسة دافئة واحدة فقط.",
+    "name": "رسم باستيل بحواف متلاشية · فرك جاف بالباستيل · تمرين مرسمي",
+    "old_name": "باستيل عفوي بارد بلمسات دافئة",
+    "open": "لا يُرسم المطبخ كله ولا مقصورة القطار كاملة؛ يخفّ أثر الباستيل الجاف عند الحواف ويتلاشى في الورق الخشن. يظل معظم الورق فارغاً، وتطفو عليه بضعة أسطر رفيعة مائلة بلون رمادي.",
+    "points": [
+      {
+        "title": "زاوية ممتلئة، وممرّ خالٍ",
+        "text": "في مشهد القراءة قرب نافذة القطار، رُسم الشخص والمنظر خارج النافذة وزاوية الطاولة حيث الكاميرا بوضوح، بينما بقي الممر أبيض، ولم يظهر من المقعد إلا جزء صغير خلف الكتف. يترك الفراغ حوله مكاناً مناسباً للكلمات على اليسار، ولا يجعل مقصورة القطار تضيق على الشخص وهو يقرأ.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "الباستيل الجاف يرسم مكعبات الثلج",
+        "text": "يبدو رسم مكعبات ثلج شفافة بالباستيل الجاف خياراً غير متوقع. في مشهد وعاء الكريستال المملوء بالكرز الأحمر، رُسمت زخارف الزجاج وقطع الثلج بالفرك الجاف بالباستيل. تحوّل اللمعان البارد والقاسي إلى حواف رمادية ناعمة ومغبّرة؛ فيبدو وعاء الكرز المثلج ناعماً وغير حادّ.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "كيف ترسم بالباستيل على ورق أبيض من دون أن تبدو الرسمة كرقعة ملصقة؟ افرك الحواف حتى يظهر الورق من تحتها، ودع الباستيل الجاف يمرّ على الورق الخشن فيترك نقاطاً بيضاء من نسيجه. حين تلين الحواف، تندمج الرسمة في الفراغ.",
+    "trick_prompt": "ورق عاجي خشن الملمس، ورسمة صغيرة بالباستيل الجاف في الأسفل، حواف مرسومة بالباستيل الجاف ومفروكة لتكشف الورق وتتلاشى في سطحه؛ قاعدة رمادية باردة ولمسات دافئة للتأكيد، ومساحة فارغة في الأعلى تتخللها كتابة رفيعة مائلة.",
+    "when": "صور يومية بخلفية مزدحمة ولمسة دافئة: اختيار الفاكهة قرب النافذة، لفّ باقة في محل زهور، أو كرز أحمر على الطاولة.",
+    "tagline": "يحوّل الصورة إلى لوحة صغيرة بالباستيل بطابع فطري، يغلب عليها الرمادي البارد مع لمسة دافئة خفيفة.",
     "look": "لا يبقى من صورتك إلا قليل من الدلائل التي تمثلها أفضل تمثيل، تُرسم في لوحة صغيرة جداً عفوية: أشكال بسيطة وحدود ناعمة ومنظور ونِسب مبسطة. تُنفَّذ بالباستيل الزيتي والباستيل الجاف وأقلام الشمع وقليل من الغواش، مع إبقاء الحبيبات وآثار الفرك وظهور الورق وتراكب الطبقات. الألوان الرئيسية باستيل رمادي بارد مثل الأزرق الرمادي والأزرق الضبابي والبنفسجي الضبابي والأخضر الرمادي، تُوزَّع غالباً في أشرطة أفقية، مع لمسة دافئة صغيرة من الأحمر الطوبي أو البني الوردي أو المشمشي أو البرتقالي الناعم. الفراغ الواسع حولها يبدو سماءً أو هواءً أو صمتاً، مع كلمات قليلة خفيفة ذات طابع أدبي.",
-    "traits": ["باستيل عفوي", "برودة مع لمسة دافئة", "حبيبات طباشيرية", "لوحة صغيرة", "فراغ شاعري"],
+    "traits": ["باستيل بطابع فطري", "درجات رمادية باردة مع لمسات دافئة قليلة", "ملمس حبيبيّ كالمسحوق", "لوحة صغيرة", "فراغ شعري"],
     "good": [
       "شذرات هادئة من مناظر طبيعية مفعمة بالمشاعر: شاطئ، تلال بعيدة، حقول، أسطح عند الغروب",
       "شخص واحد أو شيء واحد في مكان مفتوح: ظهر شخص عند البحر، كرسي قرب نافذة، شجرة في الثلج",

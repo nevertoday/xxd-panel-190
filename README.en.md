@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 190｜Naive Cool Pastel with Warm Accents
+# XXD Panel 190｜Feathered Pale Drawing · Rubbed Dry Pastel · Studio Study
 
 **Draws a photo as a small naive pastel vignette in cool greys, with only a touch of warm colour.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The kitchen and train carriage are both only partly shown; pastel strokes feather into the rough paper at the edges. Most of the sheet stays bare, with a few fine, slanted lines of grey-toned text floating in the open space.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="A filled-in corner, an empty carriage"><br><strong>A filled-in corner, an empty carriage</strong><br>In the train-window letter scene, the person, the view outside, and the camera on the table corner are all rendered solidly; the aisle is left white, and only a small patch of the seat shows behind their shoulder. That open space gives the words a natural home on the left and keeps the carriage from crowding the person reading.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="Dry pastel for ice"><br><strong>Dry pastel for ice</strong><br>Dry pastel seems an unlikely choice for clear ice cubes. In the scene with red cherries in a crystal bowl, both the cut glass and ice cubes are rubbed in with pastel. Their hard reflections turn into powdery, ragged edges, so the ice cherries look soft to the touch.</td>
+  </tr>
+</table>
+
+**Steal this trick:** How do you keep pastel on white paper from looking like a patch stuck on top? Rub back the edges to let the paper show through; as you sweep pastel across rough paper, little white flecks of the paper grain peek through. Once the edges loosen, the picture can blend into the blank space.
+
+Copy this line:
+
+> Warm ivory rough-textured paper, a small patch of dry pastel illustration near the bottom, rubbed-back edges fading into the paper; a cool grey base with warm accents, fine slanted text in the open space above.
+
+**When to use it:** Everyday photos with a busy background and a touch of warmth: picking fruit by a window, wrapping flowers at a florist, or red cherries on a table.
+
+**Formerly:** Naive Cool Pastel with Warm Accents<br>**Keywords:** Naive pastel · Cool with warm accent · Chalky grain · Small vignette · Poetic whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 190 prompt.
 
-- **What it looks like:** Only a few clues that best stand for your photo are kept and drawn as a very small naive vignette: simple shapes, soft outlines, perspective and proportions simplified. It is made with oil pastel, dry pastel, crayon and a little gouache, keeping the grain, smudges, bare paper and layered strokes. The main colours are cool grey pastels such as grey-blue, misty blue, misty violet and grey-green, often laid in horizontal bands, with a small warm note of brick red, pink-brown, apricot or soft orange. Wide empty space around it reads as sky, air or silence, with a few light, literary words.
-- **Keywords:** Naive pastel · Cool with warm accent · Chalky grain · Small vignette · Poetic whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
